@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>1-Day Wayanad Expedition | Ticoo Coffee Tribe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d44211",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221510",
+                        "coffee-dark": "#4B3621",
+                        "cream-bg": "#FAF9F6"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF9F6;
+            color: #4B3621;
+        }
+        .text-coffee { color: #4B3621; }
+        .bg-cream { background-color: #FAF9F6; }
+        .weightless-shadow { box-shadow: 0 10px 30px -15px rgba(75, 54, 33, 0.1); }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.4) 100%); }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-coffee-dark selection:bg-primary/30">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-cream-bg/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <a href="../index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                        <span class="material-icons text-xl">coffee</span>
+                    </div>
+                    <span class="font-bold text-xl tracking-tight uppercase text-coffee-dark">Ticoo Tribe</span>
+                </a>
+            </div>
+            <div class="hidden md:flex gap-10 text-sm font-medium uppercase tracking-widest">
+                <a class="hover:text-primary transition-colors" href="#">Expeditions</a>
+                <a class="hover:text-primary transition-colors" href="#">Our Beans</a>
+                <a class="hover:text-primary transition-colors" href="#">Journal</a>
+            </div>
+            <a href="../join.html" class="bg-primary text-white px-8 py-3 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-primary/90 transition-all transform hover:scale-105">
+                Contact for Pricing
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[90vh] flex items-end overflow-hidden">
+        <img alt="Wayanad Hills" class="absolute inset-0 w-full h-full object-cover hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUtx0_4KOC7NVMffPqmLFa8Kjd7GbNzhwebK80t3LE7tcqqH3QQG_8pTFOqvw51Quoxf6LE2-CVGthRZChYPtbqZO5WoqAp2COIJF0G4X_wzEsxxj6VKHCOD7Sg0H02Oc75cCLpQ82DD5o43amrcaWJjUGq0Na_gF4L7HPcmeTUyLEdbDJWFz1wyFcH-FYFLjkp6Oyh7nOnegk3m-w6g-s8JT5cmKGOAdyKpcSWnL5JK-8zM-v6unSLl93-PLa0Vq7r15mY0b2uQ"/>
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative max-w-7xl mx-auto px-6 pb-24 w-full text-white">
+            <div class="max-w-3xl hero-content">
+                <span class="inline-block px-4 py-1 bg-primary text-[10px] font-black uppercase tracking-[0.2em] rounded-full mb-6 reveal">Signature Expedition</span>
+                <h1 class="text-6xl md:text-8xl font-light leading-tight mb-8 reveal">Wayanad Coffee<br/><span class="font-semibold italic">Tribe Expedition</span></h1>
+                <p class="text-lg opacity-90 max-w-xl font-light leading-relaxed reveal">
+                    A deep dive into the heart of Malabar's high-altitude coffee culture. Experience the mist, the heritage, and the soul of the bean.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overview Stats -->
+    <section class="py-12 bg-white dark:bg-background-dark/50 border-b border-primary/5 reveal">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mb-2">Duration</p>
+                    <p class="text-2xl font-light">12 Hours</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mb-2">Intensity</p>
+                    <p class="text-2xl font-light">Moderate</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mb-2">Elevation</p>
+                    <p class="text-2xl font-light">3,200 ft</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mb-2">Group Size</p>
+                    <p class="text-2xl font-light">Max 6</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-20">
+            <!-- Left: Itinerary -->
+            <div class="lg:col-span-7 space-y-24">
+                <section>
+                    <h2 class="text-4xl font-light mb-16 tracking-tight reveal">The Journey <span class="text-primary">.</span></h2>
+                    <div class="space-y-16 relative">
+                        <div class="absolute left-4 top-2 bottom-2 w-px bg-primary/20"></div>
+                        
+                        <!-- Event 1 -->
+                        <div class="relative pl-16 reveal">
+                            <div class="absolute left-0 top-1 w-8 h-8 bg-cream-bg border border-primary/30 rounded-full flex items-center justify-center">
+                                <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            </div>
+                            <span class="text-xs font-bold text-primary uppercase tracking-widest mb-2 block">07:30 AM — Arrival</span>
+                            <h3 class="text-2xl font-semibold mb-4">Dawn at the Estate</h3>
+                            <p class="text-coffee-dark/70 leading-relaxed font-light">
+                                Meet your tribe leader at the foothills of the Chembra Peak. We begin with a traditional 'Kapi' brew served in the mist, setting the tone for the sensory journey ahead.
+                            </p>
+                        </div>
+
+                        <!-- Event 2 (Highlight) -->
+                        <div class="relative pl-16 reveal">
+                            <div class="absolute left-0 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                                <span class="material-icons text-sm">auto_awesome</span>
+                            </div>
+                            <span class="text-xs font-bold text-primary uppercase tracking-widest mb-2 block">09:30 AM — Signature Walk</span>
+                            <h3 class="text-3xl font-bold mb-6 italic">The Spice & Sips Walk</h3>
+                            <div class="rounded-xl overflow-hidden mb-6 weightless-shadow">
+                                <img alt="Plantation Walk" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByo-0HHl9SNE-BcFm1nYGlDZOrJRZocpB0TuCvuARlkY2Z5gjME29Mn0uogL4b0VxkZMzistTCU_2mpBSqbEdNeSFo0ej2Wg1zhJw7RBeRm7X-1m2HYb45Hwx-YSxiQ9K1niXEXCheW8ZutloZNIySSxPTOPtGKTqhaF_PgWCCzPrWt0PGPifGTEsSSbowWlfZUycOaI3BW0FhbU_4F-Ocgl-hUsf_4Ash4iiB96aEHuSk4ehrxmVun0PBi_QgESKdHNinqTbr_g"/>
+                            </div>
+                            <p class="text-coffee-dark/70 leading-relaxed font-light">
+                                A guided trek through our intercropped heritage plantations. Learn how the wild pepper, cardamom, and silver oak trees influence the terroir of the coffee beans.
+                            </p>
+                        </div>
+
+                        <!-- Event 3 -->
+                        <div class="relative pl-16 reveal">
+                            <div class="absolute left-0 top-1 w-8 h-8 bg-cream-bg border border-primary/30 rounded-full flex items-center justify-center">
+                                <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            </div>
+                            <span class="text-xs font-bold text-primary uppercase tracking-widest mb-2 block">01:00 PM — Tribal Lunch</span>
+                            <h3 class="text-2xl font-semibold mb-4">Farm-to-Table Experience</h3>
+                            <p class="text-coffee-dark/70 leading-relaxed font-light">
+                                Enjoy a curated meal prepared by the local community using ingredients foraged from the estate. A true celebration of Wayanad's culinary heritage.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right: Sidebar -->
+            <div class="lg:col-span-5">
+                <div class="sticky top-32 space-y-8 reveal">
+                    <!-- Pricing Card -->
+                    <div class="bg-white p-10 rounded-xl weightless-shadow border border-primary/5">
+                        <h4 class="text-sm font-bold uppercase tracking-[0.2em] text-primary mb-6">Experience Inquiry</h4>
+                        <p class="text-3xl font-light mb-8">Ready to join the tribe?</p>
+                        <div class="space-y-6 mb-10">
+                            <div class="flex items-start gap-4">
+                                <span class="material-icons text-primary/40">check_circle</span>
+                                <p class="text-sm text-coffee-dark/70 font-light">Includes all meals and sensory tastings.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-icons text-primary/40">check_circle</span>
+                                <p class="text-sm text-coffee-dark/70 font-light">Private transport within the plantation.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-icons text-primary/40">check_circle</span>
+                                <p class="text-sm text-coffee-dark/70 font-light">Expert guided plantation history tour.</p>
+                            </div>
+                        </div>
+                        <a href="../join.html" class="w-full bg-primary text-white py-5 rounded-lg font-bold uppercase tracking-widest hover:bg-primary/90 transition-all flex items-center justify-center gap-3">
+                            Contact for Pricing
+                            <span class="material-icons text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Photo Gallery -->
+    <section class="bg-primary/5 py-24 reveal">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-light mb-12 text-center text-coffee-dark">Moments from the <span class="font-bold">Estate</span></h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[600px]">
+                <div class="col-span-2 row-span-2 rounded-xl overflow-hidden group">
+                    <img alt="Coffee leaves" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZNz0u-XOzYCpHeLX4Fq1YI1htmoXK5leCRlkvFD9wb8Zh07Z_0c9m4Q3uNq6JZNXgei75cGNCWbJ2bHxE1AUFAtxSsRBhofqf4hcjcfK0272l4tJAV47zm8-4PUWD2FEWOa0BxeWa5HYpqSDjLAaciAusokNUdt7Pga1xMClO6pifu0H7TGS3qQNKuCYcZpGzd7g-yUY8BRpZZ1hRLHm__MyukjAlXRAVMmIjDF4gdtaow2CAzMu4e2-v3teOmb0qQnaS40_DvQ"/>
+                </div>
+                <div class="rounded-xl overflow-hidden group">
+                    <img alt="Roasted beans" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD677JYZ5qeFW9kwoZEgNHcptZ3pJYIebcVW2eMDlSfdRqAsSTVXs5TaWmBVwop80jIcQpBDuI00CqqUq_Hop11q5d41yFCzEqi5dA1aSdFudhDFg0Max8REF8cMRGjB0zhgFzwwOWg-eHWdQpS4XAojLvAK9TSDuI9oZcayoSCJVIhH5CBZ01RAdXOPbsMGOSCBdzNQbNoRFftloq2C46SoPjfTCNprjjg1bcT1YYukUIDoGlRWqlwjm3__bLXwc-YV-a_ItQG-Q"/>
+                </div>
+                <div class="rounded-xl overflow-hidden group">
+                    <img alt="Harvesting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkw7_-iA3QHtbooEEVS-pwNAJ_rJWxl-YNwJG8UQ-6_3828vB9NEvD8UhAwFF6Co7u4MvObCr4Ck7uw0J7NyYRdwghxeBTAkB3xPQghEkez85Q6KqIhYVXQmS_IjMQJabvz704KY1uQoNaq2HGmSI4lMyay7MnQUFOBNx3uQQn_wcmEcFPXAq_LutXm9s_uk9vXGL2IK2SfYCNk7IvQ0BGBmF9z4ShSlTb_PTgfh6EkuM6XdKb4-E0VvQkB8Rr2uOqyNbkL3D_Yw"/>
+                </div>
+                <div class="col-span-2 rounded-xl overflow-hidden group">
+                    <img alt="Coffee cup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcCK5VehydfkO8SI5_pehecm9Jrbk_n1k3D2AWR_azSYIgwqbjwvyG0Ucw7W_lnOvKUdzy01F01OZMncMLvAb4M8dJseWSwcyJbV9sx4zXAXQaJyfUp5X9u2WylI5oRjx-S7pttbYwyFcy1fg-Zj1xAcFpwoBG9pg8spzBlvunJRWk4OIb7jLok43fywhpFl64vU2lFklxFzz2MAIrRV9CW77vi4F7hTyXfTQfTbTgbVur_VmoR-C5Pqw4n3BPdBIv_-tNE-qCUg"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-dark text-white py-20 reveal">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-16">
+            <div class="space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white">
+                        <span class="material-icons text-sm">coffee</span>
+                    </div>
+                    <span class="font-bold text-lg tracking-tight uppercase">Ticoo Tribe</span>
+                </div>
+                <p class="text-white/40 font-light leading-relaxed">
+                    Preserving the soul of coffee through sustainable expeditions and direct-trade heritage beans.
+                </p>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase tracking-widest mb-8 text-primary">Explore</h5>
+                <ul class="space-y-4 text-white/60 font-light">
+                    <li><a class="hover:text-primary" href="#">Wayanad Origins</a></li>
+                    <li><a class="hover:text-primary" href="#">Coorg Highland Trail</a></li>
+                    <li><a class="hover:text-primary" href="#">Araku Valley Journey</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase tracking-widest mb-8 text-primary">Connect</h5>
+                <p class="text-white/60 font-light mb-6">join@ticootribe.com<br/>+91 98765 43210</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-20 mt-20 border-t border-white/5 text-center text-[10px] uppercase tracking-[0.3em] text-white/20">
+            © 2024 Ticoo Coffee Tribe. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lenis
+        const lenis = new Lenis()
+        function raf(time) {
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+        requestAnimationFrame(raf)
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax effect for hero image
+        gsap.to(".hero-img", {
+            yPercent: 30,
+            ease: "none",
+            scrollTrigger: {
+                trigger: "header",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        const reveals = document.querySelectorAll('.reveal');
+        reveals.forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 90%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+</html>

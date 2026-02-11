@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>3-Day Wayanad Coffee Expedition | Ticoo Coffee Tribe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#d44211",
+                "background-light": "#f8f6f6",
+                "background-dark": "#221510",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .bg-glass { backdrop-filter: blur(12px); background-color: rgba(34, 21, 16, 0.8); }
+        .gradient-overlay { background: linear-gradient(to bottom, transparent, #221510); }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-stone-800 dark:text-stone-200 antialiased">
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full overflow-hidden">
+        <img alt="Wayanad Coffee Plantation" class="absolute inset-0 w-full h-full object-cover hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzW5i6zLQ-g59FJTY4-GLsa4t4BqEBdowj5CqbNpw_8GigB1adThBq5dc3KypYgCMP6POY1LTwNXgnDDimtTl6cHJprXbghLoB21jRlorseIeqCj0Jw3bYX2-h99-pa2E3pjy7gF57jyHshpwkv_2NTASPK5HddyBY4DkgFDHRWY-9_OrBckidgg-jovswfEvS5fKph3BAZdgk2kYTFlkWiAXuow9dXeoeNrN1tNVZjT2fEVNA3Tvl4jQyTVzwtIqjyFO3o77rzQ"/>
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="absolute inset-0 gradient-overlay"></div>
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4">
+            <span class="inline-block py-1 px-4 rounded-full bg-primary/20 border border-primary text-primary text-sm font-bold tracking-widest uppercase mb-6 reveal">
+                Ticoo Tribe Expeditions
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 max-w-4xl reveal">
+                The Wayanad Coffee <br/><span class="text-primary italic">Deep-Dive</span>
+            </h1>
+            <p class="text-lg md:text-xl text-stone-300 max-w-2xl mx-auto leading-relaxed reveal">
+                A 3-day technical immersion into legacy estates, anaerobic fermentation, and high-altitude forest coffee foraging.
+            </p>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <span class="material-icons text-white">expand_more</span>
+        </div>
+    </section>
+
+    <!-- Trip Overview Bar -->
+    <div class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-primary/10">
+        <div class="container mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+            <div class="flex items-center gap-8 overflow-x-auto">
+                <div class="flex items-center gap-2">
+                    <span class="material-icons text-primary">schedule</span>
+                    <span class="font-medium">3 Full Days</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="material-icons text-primary">terrain</span>
+                    <span class="font-medium">Moderate Difficulty</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="material-icons text-primary">analytics</span>
+                    <span class="font-medium">SCA Methodology</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-4">
+                <span class="text-sm font-bold text-primary">Next Cohort: Oct 12-14</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-20 space-y-32">
+        <!-- Day 1: Legacy -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+            <div class="lg:col-span-7 relative group">
+                <div class="absolute -top-4 -left-4 bg-primary text-white font-bold py-2 px-6 rounded-lg z-10">DAY 01</div>
+                <div class="overflow-hidden rounded-xl">
+                    <img alt="Old Estate" class="w-full aspect-video object-cover transition duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSHHxy9QYZSwGn2y55pr4zAbmA4HZhaAbD7ixS7mFN1kh8cQMOKOaVM32MK4L9o8XrYGAh9Ks47gU9UhF9URhVihY_pWUYRxUu5xnNqTBsO1tNXOFZQ5tsM1gctDaSUky_64SbSVHurO1sLX4r9pYDDteqjkbT4-beFbivMRfBrys9h44YDtG_h-YwLs7EFaAjicNER5QLIywXTJpVzR3cLmbvs7Y03Vd3RU3Ll5b0G_-bhdYMeJ2JdDOlztxcfEv4X7n5xSO15w"/>
+                </div>
+                <div class="absolute bottom-6 right-6 bg-glass p-4 rounded-lg border border-primary/20 text-white">
+                    <p class="text-xs uppercase tracking-tighter opacity-70">Region Altitude</p>
+                    <p class="text-2xl font-bold">1,200m - 1,450m</p>
+                </div>
+            </div>
+            <div class="lg:col-span-5 space-y-6">
+                <h2 class="text-4xl font-bold leading-tight">Heritage Estates: <br/>The Soil Legacy</h2>
+                <p class="text-stone-500 dark:text-stone-400 leading-relaxed text-lg">
+                    We begin at a 120-year-old family estate where the soil composition is rich with volcanic minerals. Our focus today is on agricultural sustainability and the historical evolution of Indian Arabica.
+                </p>
+                <ul class="space-y-4 pt-4">
+                    <li class="flex items-start gap-4">
+                        <span class="material-icons text-primary">check_circle</span>
+                        <div>
+                            <span class="font-bold">Soil pH Analysis</span>
+                            <p class="text-sm text-stone-500">Understanding how acidity levels affect cherry sweetness.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="material-icons text-primary">check_circle</span>
+                        <div>
+                            <span class="font-bold">Old-Growth Cupping</span>
+                            <p class="text-sm text-stone-500">Comparing heirloom varieties vs modern hybrids.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Day 2: The Art of Processing -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+            <div class="lg:col-span-5 lg:order-1 order-2 space-y-6">
+                <div class="bg-primary/10 border-l-4 border-primary p-6 rounded-r-lg mb-8">
+                    <span class="text-primary font-bold uppercase tracking-widest text-sm">Day 02: Processing</span>
+                    <h2 class="text-4xl font-bold mt-2">Fermentation & <br/>Flavor Design</h2>
+                </div>
+                <p class="text-stone-500 dark:text-stone-400 leading-relaxed text-lg">
+                    Witness the science of the wash. We spend the day at the Ticoo Processing Lab experiment with anaerobic fermentation tanks and raised honey-drying beds.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-6">
+                    <div class="p-4 bg-background-light dark:bg-primary/5 rounded-lg border border-primary/10">
+                        <p class="text-primary font-bold text-xl">48h</p>
+                        <p class="text-xs text-stone-500 uppercase">Anaerobic Cycle</p>
+                    </div>
+                    <div class="p-4 bg-background-light dark:bg-primary/5 rounded-lg border border-primary/10">
+                        <p class="text-primary font-bold text-xl">Brix 22°</p>
+                        <p class="text-xs text-stone-500 uppercase">Sugar Concentration</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 lg:order-2 order-1 relative group">
+                <div class="overflow-hidden rounded-xl">
+                    <img alt="Drying Beans" class="w-full aspect-square object-cover transition duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA_ogH_2aSyExJiH0Z9dJn9dweOU-6Caa_321QU6wY-taTU95XZFoJrknDXqhxNpJ_6v6F3CZAJ_74LRHY3sAWRfuKIYQmuxCMDDdm9_NHB68OcCc5lflJkRsaBVBScYdSgeQ-jfJMjyhbSqoPlVw6tTNgjTD70MSdsqFVw-aqXRFxakDEcW_SjIweKxWaqQ2IMhVABgia1a4mEwibjYzpRAQjjggqi6rP0feuyIsFD7x8UmHSQkT21dXCy37mQp09QwyZwbBDhg"/>
+                </div>
+            </div>
+        </section>
+
+        <!-- Day 3: Forest Foraging -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+            <div class="lg:col-span-7 relative group">
+                <div class="absolute -bottom-4 -right-4 bg-stone-900 text-white font-bold py-2 px-6 rounded-lg z-10 border border-primary/30">FINAL DAY</div>
+                <div class="overflow-hidden rounded-xl">
+                    <img alt="Forest Coffee" class="w-full aspect-video object-cover transition duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAehQhAeZVY44TtMtyKxZAX39u1njWabARwuPxmaMWTU8eM5h0s7kp87ZfQNBgdwsgrxqSGevN9xIsbzmPz1ZS-kfQ9IZQV8tqtQR6_Uhb4ZLiyCRPYbAUqLANDfp9W6cpvKFHmvnv2YsHoU3-R0tvNv8dcKvt-HBLgUZZLlfhCr8fEeU8Il32KYR1VRSi8XQB0U_uRjQqURp5pwESVJOMGX_B5hWUVYGHUsx64ghJQB0uVwJLC0mr7_OsevZeiogFoxnpcBww6sw"/>
+                </div>
+            </div>
+            <div class="lg:col-span-5 space-y-6">
+                <h2 class="text-4xl font-bold leading-tight">Wild Harvest: <br/>Forest Coffee Foraging</h2>
+                <p class="text-stone-500 dark:text-stone-400 leading-relaxed text-lg">
+                    The expedition culminates in a trek to the protected forest zones. Here, coffee grows in its wildest state, nurtured by the biodiversity of the Western Ghats.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition">
+                            <span class="material-icons">park</span>
+                        </div>
+                        <span class="font-medium">Endemic Flora Discovery</span>
+                    </div>
+                    <div class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition">
+                            <span class="material-icons">groups</span>
+                        </div>
+                        <span class="font-medium">Tribal Knowledge Exchange</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specs Grid -->
+        <section class="bg-primary/5 rounded-xl p-8 lg:p-12 border border-primary/10 reveal">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold">Expedition Logistics</h3>
+                <p class="text-stone-500 mt-2">The finer details for the technical explorer.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="space-y-3">
+                    <span class="material-icons text-primary">bed</span>
+                    <h4 class="font-bold">Lodging</h4>
+                    <p class="text-sm text-stone-500 dark:text-stone-400">Eco-conscious estate bungalows with panoramic plantation views.</p>
+                </div>
+                <div class="space-y-3">
+                    <span class="material-icons text-primary">restaurant</span>
+                    <h4 class="font-bold">Culinary</h4>
+                    <p class="text-sm text-stone-500 dark:text-stone-400">Traditional Malabar cuisine infused with coffee cherry reductions.</p>
+                </div>
+                <div class="space-y-3">
+                    <span class="material-icons text-primary">science</span>
+                    <h4 class="font-bold">Equipment</h4>
+                    <p class="text-sm text-stone-500 dark:text-stone-400">Full access to refractometers, cupping kits, and moisture meters.</p>
+                </div>
+                <div class="space-y-3">
+                    <span class="material-icons text-primary">commute</span>
+                    <h4 class="font-bold">Transport</h4>
+                    <p class="text-sm text-stone-500 dark:text-stone-400">4x4 Estate vehicles provided for all rugged terrain transfers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organic Gallery Grid -->
+        <section class="space-y-8 reveal">
+            <h3 class="text-3xl font-bold text-center">Life in the Tribe</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img class="w-full h-64 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj_KA4D8JwCGeg9vnjq76BivsvPXrYlLc_imDrWpu1G6X6jkA8010FS7dDHEIEA2R3GU8E0W2bOPKx36JXz6g2YMQeYGeRvmj1NW9JkaEgH9p99mxHiSUx4bRig8B6hpLKYS0tQ9d7wspxmf-5-oJj7HNKfbNR3prNqZ84nU76LvxWl3yc34YC8mDKTOl2B3lmn_-WdFuFvJKET7q-qKSsImmmb2SrwAwb5TGjCsauOga4TFbWVV4th6UfTu0HwAwPabinLbqcYQ"/>
+                <img class="w-full h-64 object-cover rounded-lg mt-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI47E9CLsdkthGlMjzEqBnfA6lE6PP-HHv66hRMv30YLC42s9BbcU9li0NQ4VoZDxyXLDYm0ObcZ3xQtJJR7MbZlT16PFHSkusLv7EXMniB78AkhwtgvBMeN3pjkZtifqWiytTGRSBMFG_7bRjF3P9MEiaHiFd-RJLkywmnROoVITJmczziQV9j6nzvL_dWPdbu8HDCiQZV9e1aA0wv3v4LWnqhgNdXJucMP9WA1wv30xhilIs1P1ILJijQeK01pulC4h7IZie5A"/>
+                <img class="w-full h-64 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRqKxIoo9wFpaNncvHNiJWMJjcnBnIMKZ7oPz5J5S1ZNimJu5EP78ZNHmQSk8k9XYoR_TMHsxoTGnUaXaFKMv24vTeNzccZBDJdoYhQvGx1ma8zEMY_IxvD548s_cMaRU505fNi0FDYxxiCuiqtRuJ9yu-NZmcKUtFuZVumcDmEqXFRSGyF6ZRLySBztqpegRcAr8QYafdPMdbS0l-64LprB0KVSHlbAWP9wdY9SIMOM0iyos63C56rxzBgVryLYpHxADXRuupvg"/>
+                <img class="w-full h-64 object-cover rounded-lg mt-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOWEo-F3JN-vSt10VDUIqtqh1MawE7KZvq5-PvZKaQiFqMPq0fTZDsjM0KcLzrCXBhztDj2wmLDpOKGJ-oX97Ce0fCudjFUlpr-9t799YvgMvt8ivGRAupfaomAnoKB0nZ1KqpJmuv3bRBk6r508H02L4IUT98htDpzxwVw-DpDm_rOQpfBAPb58crFmSvG9e8xmdDaekOLFQJmFEZB6HXCp7P4UP_sU6nZ0uI9ATAcrNI6hHseKDvzbzaIntAzUbQgxePN2s9CQ"/>
+            </div>
+        </section>
+    </main>
+
+    <!-- Map/Location Footer -->
+    <section class="w-full h-96 relative reveal">
+        <div class="absolute inset-0 bg-stone-300 dark:bg-stone-800">
+            <img class="w-full h-full object-cover opacity-50 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-88HFtLerL8kkzGe0i5IGqg5FBaQMyp877JrZP44VvGhXhCrRsDayDMXy1eUeN4rjD9VYm_btArnmSsUaKNt6is_aPv6j-VNkNVk2iOGPB7CEuC7svE7s3DYs_OkeAxQSTu_CY_1fEKbd9FgOZ78wBql6V8HPX64v9jipvZF1es8zW0kunXWse-L9kLz_y4v-fZwLNuYNs8qrEvV3FhaWwf9y4CL766w3YpvCq9gCYxy9iRPVGL9nH0c7zilq2DH89Zhgunbjdw"/>
+        </div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="bg-glass p-8 rounded-xl border border-primary/20 text-center max-w-md mx-4">
+                <h4 class="text-2xl font-bold mb-2">Join the Next Tribe</h4>
+                <p class="text-stone-300 mb-6">Limited to 12 explorers per batch for an intimate technical experience.</p>
+                <a href="../join.html" class="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 rounded-full transition w-full inline-block">
+                    Check Availability
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Button -->
+    <div class="fixed bottom-8 right-8 z-[100]">
+        <button class="flex items-center gap-3 bg-primary hover:scale-105 transition-transform text-white px-6 py-4 rounded-full shadow-2xl shadow-primary/20 border-2 border-white/10 group">
+            <span class="material-icons group-hover:rotate-12 transition-transform">chat_bubble</span>
+            <span class="font-bold tracking-wide">Contact to Book</span>
+        </button>
+    </div>
+
+    <!-- Simple Footer -->
+    <footer class="bg-background-light dark:bg-background-dark py-12 border-t border-primary/5">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <a href="../index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">T</div>
+                    <span class="text-xl font-bold uppercase tracking-tighter">Ticoo Coffee Tribe</span>
+                </a>
+            </div>
+            <div class="flex gap-8 text-sm text-stone-500 font-medium">
+                <a class="hover:text-primary transition" href="#">Sustainability</a>
+                <a class="hover:text-primary transition" href="#">Roastery</a>
+                <a class="hover:text-primary transition" href="#">Education</a>
+                <a class="hover:text-primary transition" href="#">Careers</a>
+            </div>
+            <p class="text-xs text-stone-500">© 2024 Ticoo Coffee Co. Wayanad Expedition v2.1</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lenis
+        const lenis = new Lenis()
+        function raf(time) {
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+        requestAnimationFrame(raf)
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax effect for hero image
+        gsap.to(".hero-img", {
+            yPercent: 30,
+            ease: "none",
+            scrollTrigger: {
+                trigger: "section",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        const reveals = document.querySelectorAll('.reveal');
+        reveals.forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 90%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+</html>

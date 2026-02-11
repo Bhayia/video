@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>2-Day Coorg Expedition | Ticoo Coffee Tribe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4ee740",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#122111",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .weightless-shadow {
+            box-shadow: 0 10px 40px -15px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display">
+    <!-- Header Navigation -->
+    <nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <a href="../index.html" class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-primary flex items-center justify-center rounded">
+                        <span class="material-icons text-white text-sm">landscape</span>
+                    </div>
+                    <span class="font-bold tracking-tight text-xl text-slate-800 dark:text-white uppercase">EXPEDITION <span class="text-primary">COORG</span></span>
+                </a>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a class="hover:text-primary transition-colors" href="#">Overview</a>
+                <a class="hover:text-primary transition-colors" href="#">Experience</a>
+                <a class="hover:text-primary transition-colors" href="#">Guides</a>
+                <a class="hover:text-primary transition-colors border-b-2 border-primary" href="#">Itinerary</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <!-- Hero Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-20 reveal">
+            <div class="lg:col-span-8">
+                <div class="relative h-[500px] overflow-hidden rounded-lg group">
+                    <img alt="Coorg Coffee Estate" class="w-full h-full object-cover hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc62X6qsnBo-3Dt3zouv2h73zQxVUzq8YCof2THWfMIDZqL55K_qkrk7tvhZrWXY5XdEi68MQ2hk-u7seGpI0XoxKEySk-8GMgUNZe3RnbOYArfQ1j9T-HUZWgPb_4LIuCEIjIyL6bsdDCJLf_9XcxHqlPmW54qAE4Lt4YRB5k8HHiJAjcztatlZfJKGWACBE-WJf7o7NgNAUqDQzv1LSt0C-WGE8RLrTAluYQ0oOEgJWui8sZirTkICLvjVmUXfMy4gtFeHd82w"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-10">
+                        <span class="text-primary font-semibold tracking-widest uppercase text-xs mb-3">Premium 2-Day Expedition</span>
+                        <h1 class="text-white text-5xl font-bold max-w-2xl leading-tight">The Art of Coffee & Forest Whispers</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-4 flex flex-col justify-center space-y-8">
+                <div>
+                    <h2 class="text-sm font-bold uppercase tracking-widest text-primary mb-4">The Essence</h2>
+                    <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-400">
+                        A curated journey into the heart of Karnataka's coffee country. From the delicate science of cupping to the raw power of the Western Ghats.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons text-primary mb-2">hotel</span>
+                        <h3 class="text-xs font-bold uppercase tracking-tight text-slate-400">Stay</h3>
+                        <p class="text-sm font-medium">Luxury Eco-Lodge</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons text-primary mb-2">groups</span>
+                        <h3 class="text-xs font-bold uppercase tracking-tight text-slate-400">Group Size</h3>
+                        <p class="text-sm font-medium">Private (2-4 Max)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Itinerary Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <div class="lg:col-span-8">
+                <!-- Tab Headers -->
+                <div class="flex space-x-12 border-b border-slate-200 dark:border-slate-800 mb-12 reveal">
+                    <button class="pb-4 border-b-2 border-primary font-bold text-lg tracking-tight">Day 01: Estate & Coffee</button>
+                    <button class="pb-4 text-slate-400 font-medium text-lg tracking-tight hover:text-slate-600 dark:hover:text-slate-200 transition-colors">Day 02: Forest & Flavor</button>
+                </div>
+
+                <!-- Day 1 Content -->
+                <div class="space-y-16">
+                    <!-- Activity 1 -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start group reveal">
+                        <div class="w-full md:w-1/3">
+                            <div class="aspect-square overflow-hidden rounded-lg bg-slate-100">
+                                <img alt="Coffee Harvesting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD8jIV3BPBQMGuGZsrL4WXzWMPq3rsrMYUPbz7Pm3wmwweWmqbxpF9yYff1nv1a0XjYcfz6MUBQOdtEOO1XQEU5M-xc_KuEx9vFRXuHchiXMY9lL4Kz_z5M8mYLsweAqgLeMbsZ67fw7mAoaf9H-QHRgspUknqpOOomYcS_JGWX0RuzlruH4HbYWgdvE7T2wPTGdC91fVokpK4R0Eb0tk2ndKfzgV3HYEAJgoBqobzs2D0QISG2V3SXQx4qlwbPSbKKjpe6XzOVQ"/>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-2/3">
+                            <div class="flex items-center space-x-3 text-primary mb-3">
+                                <span class="material-icons text-sm">schedule</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">09:00 AM — Morning Walk</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Estate Heritage Walk</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-light">
+                                Wander through century-old shade-grown coffee trails. Learn the delicate balance of the ecosystem where cardamom, pepper, and coffee thrive together under giant silver oak trees.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="flex flex-col md:flex-row-reverse gap-8 items-start group reveal">
+                        <div class="w-full md:w-1/3">
+                            <div class="aspect-square overflow-hidden rounded-lg bg-slate-100">
+                                <img alt="Coffee Cupping" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRoXmgrm1WWwo8-4gX-KX7fBRASyUzWQ6auFu-uHvrIODVmFMKqt4dazh1f7OimhqGytjmfk-bC76uiBqn5oyvNzVxrVBG53AWFdsSL1GX9TQLe-uN3n1uB6rBpr6VlGjjvxpcT-ujfDK-OrnHBer7zMkK0VQLUInPx9RS2N1hRwzGWlUX5Tqd99KSiA0zZtZIS-W0I90YmStwSqiycKgGv8g6PBNsLSwc7o2knslVMa7GIidn7TJUOwsVL4pMqAI8FkZCPq6g1w"/>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-2/3">
+                            <div class="flex items-center space-x-3 text-primary mb-3">
+                                <span class="material-icons text-sm">coffee</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">02:00 PM — Sensory Session</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">The Cupping Room</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-light">
+                                Engage your senses in a professional coffee cupping session led by our certified roastmaster. Discover the nuances of aroma, acidity, body, and flavor profiles of premium Arabica.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sticky CTA Sidebar -->
+            <div class="lg:col-span-4">
+                <div class="sticky top-28 space-y-6 reveal">
+                    <div class="bg-white dark:bg-slate-900 p-8 rounded-lg border border-slate-200 dark:border-slate-800 weightless-shadow">
+                        <h4 class="text-xl font-bold mb-2">Request Itinerary</h4>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed font-light">
+                            This is an exclusive, private expedition. Pricing is tailored based on your preferred dates, group size, and specific dietary requirements.
+                        </p>
+                        <a href="../join.html" class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center space-x-2">
+                            <span class="material-icons text-sm">mail_outline</span>
+                            <span>CONTACT US FOR PRICING</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-900 py-20 mt-20 reveal">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-slate-400 text-sm max-w-lg mx-auto leading-relaxed font-light">
+                © 2024 Ticoo Specialty Coffee & Agrotourism. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lenis
+        const lenis = new Lenis()
+        function raf(time) {
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+        requestAnimationFrame(raf)
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax effect for hero image
+        gsap.to(".hero-img", {
+            yPercent: 20,
+            ease: "none",
+            scrollTrigger: {
+                trigger: ".lg:col-span-8",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        const reveals = document.querySelectorAll('.reveal');
+        reveals.forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 90%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+</html>

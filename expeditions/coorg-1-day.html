@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>1-Day Coorg Expedition | Ticoo Coffee Tribe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d452",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "coffee-dark": "#4B3621",
+                        "alabaster": "#FAF9F6",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF9F6;
+            color: #4B3621;
+        }
+        .timeline-line {
+            width: 2px;
+            background: linear-gradient(to bottom, #11d452 0%, #11d452 70%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-alabaster dark:bg-background-dark font-display">
+    <!-- Sticky Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <a href="../index.html" class="flex items-center gap-2">
+                    <span class="material-icons text-primary text-3xl">nature_people</span>
+                    <span class="text-xl font-extrabold tracking-tight text-coffee-dark dark:text-white uppercase">Coorg Expedition</span>
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold uppercase tracking-widest text-coffee-dark/70 dark:text-white/70">
+                <a class="hover:text-primary transition-colors" href="#overview">Overview</a>
+                <a class="hover:text-primary transition-colors" href="#itinerary">Itinerary</a>
+                <a class="hover:text-primary transition-colors" href="#highlights">Highlights</a>
+                <a class="hover:text-primary transition-colors" href="#gallery">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-[80vh] flex items-center pt-20 overflow-hidden" id="overview">
+        <div class="absolute inset-0 z-0">
+            <img alt="Coorg Coffee Plantation" class="w-full h-full object-cover brightness-[0.7] hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh7wQ0TKa8S4YaJEMxIlAajcXt6ske6yYsSOYCqnxsJ2cc_ahSMLWxI3riJCfOy1XqWGw5vytF8M3RS5asT9ijomcz5VwXY1NOgds3zIOkCIxsWdXNsecQbmYKS-tq5xsKnFW8hjioUuQBZYf7hXyGpryEfhxIjPAj8nVYlu0aUFBCGoW-gh_R83TvoeM6hAvxqfdjiQMqAy8Mwbo_BBSXrd03kNZueXj4O0LK5FEEPLIZDSXen6DWwdmK-2Vcc1R26eQWvpz4HA"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-alabaster via-transparent to-transparent dark:from-background-dark"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-end pb-20">
+            <div class="space-y-6 reveal">
+                <span class="inline-block py-2 px-4 bg-primary text-white text-xs font-bold tracking-[0.2em] uppercase rounded-full">Exclusive Tour</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight">1-Day Coffee <br/><span class="text-primary italic">Expedition</span></h1>
+                <p class="text-xl text-white/90 max-w-md font-light leading-relaxed">
+                    Unveil the secrets of the world's finest coffee in the heart of the Western Ghats. A journey from misty harvest to the perfect brew.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-4 md:justify-end reveal">
+                <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-6 rounded-xl text-white flex-1 min-w-[160px]">
+                    <span class="block text-xs uppercase tracking-widest text-primary font-bold mb-1">Duration</span>
+                    <span class="text-2xl font-bold">12 Hours</span>
+                </div>
+                <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-6 rounded-xl text-white flex-1 min-w-[160px]">
+                    <span class="block text-xs uppercase tracking-widest text-primary font-bold mb-1">Activity Level</span>
+                    <span class="text-2xl font-bold">Moderate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Itinerary Section -->
+    <section class="py-24 px-6 max-w-5xl mx-auto" id="itinerary">
+        <div class="text-center mb-20 reveal">
+            <h2 class="text-4xl font-extrabold text-coffee-dark dark:text-white mb-4">The Journey Schedule</h2>
+            <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+        </div>
+        <div class="relative">
+            <!-- Central Timeline Line -->
+            <div class="absolute left-4 md:left-1/2 top-0 bottom-0 timeline-line -translate-x-1/2"></div>
+            
+            <!-- Morning Mist Harvest -->
+            <div class="relative z-10 mb-24 flex flex-col md:flex-row items-center reveal">
+                <div class="hidden md:block w-1/2 pr-12 text-right">
+                    <img alt="Coffee Harvest" class="rounded-xl shadow-2xl ml-auto w-4/5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM6OXk-clTJvtK4m7ShS6EQL02nHtWPQhzconH-Yiw_1ELjnmBWuQAdzLXPKS7iPVz3mYo-EtToZMX9TCINK4lNFVRYTnM8T-NIwCujbvmcrOL4pgQpyBvNRPtafT6ZrqrRDvUANNqqOs5rsmoGbRyDTLfH5thmGsjibI59rmJ8MgmpK5RbYhOed-aHi6uWL4aXPhZ9Onl-U8X-q-dvTtpBk4PmEBxC_mu933jKgXeAF0pokaX4GZxApPlJM1mpoWjpTDGHx2FsQ"/>
+                </div>
+                <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/40">
+                    <span class="material-icons text-sm">wb_twilight</span>
+                </div>
+                <div class="w-full md:w-1/2 pl-12 md:pl-16">
+                    <span class="text-primary font-bold tracking-widest text-sm uppercase">06:00 AM — 09:30 AM</span>
+                    <h3 class="text-3xl font-extrabold text-coffee-dark dark:text-white mt-2 mb-4">Morning Mist Harvest</h3>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed mb-6 font-light">
+                        Begin your day as the mist rolls over the estate. Join our expert pickers in the "Red Cherry Selective" process. Learn to identify the peak ripeness of Arabica beans.
+                    </p>
+                    <div class="md:hidden mb-6">
+                        <img alt="Coffee Harvest" class="rounded-xl shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgqufQ3TWP9D9sSwDt7k7WBa93q05_RhsyULNl-x7_AKbe2siPJ8cZPyb7VgQ9h_Bom4iKIhnkEvU2awJYe8bSqOo_rCmaflgwz2cZjSha_ftGf99yHUZNjqHaUubVnJ_9-P_VrOmPvqfPDIacU-LkjTfHpmL_uajog882hLbyJKt0wv8RV_rQXTZCb7EQ6sn2o1IsWpy9Lq9jIjyZEXUBrUd8W38a7MP0LtXRzAcZ54KTXx5WLBTNh8kZeVnF8LkDUl9BInQig"/>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch -->
+            <div class="relative z-10 mb-24 flex flex-col md:flex-row items-center reveal">
+                <div class="w-full md:w-1/2 pr-12 md:pr-16 text-left md:text-right order-2 md:order-1">
+                    <span class="text-primary font-bold tracking-widest text-sm uppercase">12:30 PM — 02:00 PM</span>
+                    <h3 class="text-3xl font-extrabold text-coffee-dark dark:text-white mt-2 mb-4">Traditional Kodava Lunch</h3>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed mb-6 font-light">
+                        Refuel with an authentic Coorgi feast served on the bungalow veranda. Experience the famous "Kadamuttu" and "Pandhi Curry" amidst the sounds of the plantation.
+                    </p>
+                    <div class="md:hidden mb-6">
+                        <img alt="Traditional Meal" class="rounded-xl shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHVWyR5R2R1SUFRzVCIRGztNx7F-xiGQKkBbwoeffPCCohgUgBPt7BFTlM0snwlg1-AkIrKkK22ge7JNwXsnM8T_YC8mJGLbxOaAjVm5Cks0_2uo4gUMvwhTKiRQTpYC2xiuKOL_YtDdakkinWYVhsv8AIw_OD3z9WEuyH5HdqvID_wbHtQde3ih9aJatZGo3wmRf64DXcmUUANysm3-DtT-BoE88KlynXJu7jnqx0qmIZ0Y3hcnKwATS5d0zH10dTDI16I8THAQ"/>
+                    </div>
+                </div>
+                <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/40 order-1 md:order-2">
+                    <span class="material-icons text-sm">restaurant</span>
+                </div>
+                <div class="hidden md:block w-1/2 pl-12 order-3">
+                    <img alt="Traditional Meal" class="rounded-xl shadow-2xl w-4/5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaGe9u92bloJNaBnD_NL9qr4Au5ZTX1NcJoocvVRYM_sPVKbwtH-d5EOy8i1FvFIgaij0-RsfopXaAwWidD-dz0t9nLea6AOkBaR1gJwWDzCo2sNNGF5G34EQa9FNzPIth5V1ERDgecDBL6cfn-SwX4iiqI77WI9Z6NjmrGImz7vjnJb2Yq-oc7U-n6hB_oRXKclsjBWpWucwJxjMxzu-aoVxGSeu7e8o3uNhiUaShet4HrDm1vLVyWcxqBTcPzMsSnSiLbgs2_w"/>
+                </div>
+            </div>
+
+            <!-- Barista Workshop -->
+            <div class="relative z-10 flex flex-col md:flex-row items-center reveal">
+                <div class="hidden md:block w-1/2 pr-12 text-right">
+                    <img alt="Barista Workshop" class="rounded-xl shadow-2xl ml-auto w-4/5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5lRXZBkd8lGPWhfM1RQz7qaY3QazT_NCWo6q5ueLWEJVNhGGl65rC3Tx-v16iPVYjABMBp3dyvEgwaLGBBqSCXQCduxp2feE-rKn0mLoNv5Dt6bf3KVW5YEdahaqrN2JoBfMDOkcxbs23beHZCmGdkEE5-7hNdWHfiIMYq53onuwCN9D2Kpou-KWFrcCJq41r3PxNKzulOKgRy7sdZT-b4PRPT3wxlcX1AWGdDhZ0aqua0KCCkDSjUXQ1oA5pzshIFF34tfMg_Q"/>
+                </div>
+                <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/40">
+                    <span class="material-icons text-sm">local_cafe</span>
+                </div>
+                <div class="w-full md:w-1/2 pl-12 md:pl-16">
+                    <span class="text-primary font-bold tracking-widest text-sm uppercase">03:30 PM — 06:00 PM</span>
+                    <h3 class="text-3xl font-extrabold text-coffee-dark dark:text-white mt-2 mb-4">The Barista Workshop</h3>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed mb-6 font-light">
+                        The ultimate sensory finale. Master the art of roasting, grinding, and brewing. Learn three professional brewing techniques: V60 Pour-over, Syphon, and Cold Brew.
+                    </p>
+                    <div class="md:hidden">
+                        <img alt="Barista Workshop" class="rounded-xl shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVHhwaPYlW6GOCICwPqJst5FrZbhoXywvoN3A8wy2yRPR_9SiH8pmxmRU0x9N__YglN8N5BMjBt1J7ylgm0lJH3PmmV-ClQWCXaetf0aPH681xntfRTEIwCcd-hA8MMZrGxAsDwmlVeBkP_PBlKc2H_7ZYTElJ8u4FFKx6SdsryR7cfbK9x--2ZAKu8RYmyv8F1O2MdGDl6wYYWote8Ch1WH-I9wRQqlneujfm2ym4knJw6a3gNTiGRY0GS5AVFycEorX2SR3kQQ"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Grid -->
+    <section class="bg-primary/5 dark:bg-primary/10 py-24" id="highlights">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 reveal">
+                <div>
+                    <h2 class="text-4xl font-extrabold text-coffee-dark dark:text-white mb-2">Expedition Highlights</h2>
+                    <p class="text-coffee-dark/60 dark:text-white/60 text-lg">Curated experiences you won't find anywhere else.</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 reveal">
+                <!-- Highlight 1 -->
+                <div class="group bg-white dark:bg-background-dark p-8 rounded-2xl shadow-xl shadow-primary/5 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
+                        <span class="material-icons text-3xl">psychology</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-coffee-dark dark:text-white mb-4">Botanical Expertise</h4>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed font-light">
+                        Learn about the soil composition, shade-grown methods, and the delicate ecosystem of Coorg's plantations.
+                    </p>
+                </div>
+                <!-- Highlight 2 -->
+                <div class="group bg-white dark:bg-background-dark p-8 rounded-2xl shadow-xl shadow-primary/5 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
+                        <span class="material-icons text-3xl">eco</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-coffee-dark dark:text-white mb-4">Sustainable Living</h4>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed font-light">
+                        A behind-the-scenes look at zero-waste coffee processing and organic farming techniques used for decades.
+                    </p>
+                </div>
+                <!-- Highlight 3 -->
+                <div class="group bg-white dark:bg-background-dark p-8 rounded-2xl shadow-xl shadow-primary/5 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
+                        <span class="material-icons text-3xl">workspace_premium</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-coffee-dark dark:text-white mb-4">Cupping Certificate</h4>
+                    <p class="text-coffee-dark/70 dark:text-white/70 leading-relaxed font-light">
+                        Receive a "Coorg Coffee Enthusiast" certificate after completing the roasting and brewing masterclass.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-24 px-6 max-w-7xl mx-auto reveal" id="gallery">
+        <h2 class="text-4xl font-extrabold text-coffee-dark dark:text-white text-center mb-16">Visual Story</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:h-[600px]">
+            <div class="col-span-2 row-span-2 overflow-hidden rounded-2xl">
+                <img alt="Expedition View" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuhpZDn7kue7PRwZc640pHEEhCBfHt6DQDaKN8UXZYNEeEDFkAYB8-ZpQXVU3YWIXtYkrGp73CUyyR9rRQrcIfGVrznNJJqIy6wjZkXXFO3Y_LHqPmazr-xq2egoKvnvdKWd4HiK36hcInqglF0saqrFcloh3Cu6Uy3cg8ZyYHROrW5lnA6HkXHJdJONIMp3qdsJauFdaoBy-nDjTdsdcgeb73lur3o5lfc6jhr1zu_rfc-bdcH4lsLjnLuv6THxPKlojG7VJPQg"/>
+            </div>
+            <div class="overflow-hidden rounded-2xl">
+                <img alt="Coffee Detail" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo0ghMu8CGtlBruZRbeJR7Ah8XuHdSPU_mDPzdRrjVS8CZOB-Z_1STm08anbyt4lvHXWzWUke55AiXGO0rgBAuod5ZST4vAOP-0O-rtsjsrOTY3ZCjmC_aQr2Nhl5bf_0im8m1td24Uo51iDgUvR3POhw6kPzfo9Cu4Qs0g3CrZcTlOo1EiAjsE-IsU4D4GugC9127tAdtn9oVZwaQxl_eDQ4pk4FaxYSo2yVL06WW6_S7siV8LBsqfHJCfk1oO9bWFnRaCNe90A"/>
+            </div>
+            <div class="overflow-hidden rounded-2xl">
+                <img alt="Brewing" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAd35n4gnTUA-8l6eOXG-JizrEoCLHaD-DIKswX_mmMn_78UoOaLPTWVI4Ojfh_AMOBNFYf61aikG8GSnQ-HqSEm1UJviUryRdAbvbN2mNC729Nq_nrEUkUSwt5zOe0Quc804MjfLpKG0FhBB-k0BpmMK5_5mS21ZBcp5bfj6fK1B6_Og0_0cvNOSwZRCFH12dIvy9xujPUb2M6BpLbI5uEsU3HRqEvbeckuUUtUv9LZllIfWrvhl3uaqFqBEFKUpai4BDq0l55g"/>
+            </div>
+            <div class="col-span-2 overflow-hidden rounded-2xl">
+                <img alt="Estate View" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbtyHEGgHUWq3CKpVTQc0F2332yXBm8fh6I0jTZeKyUzLm_esJKhiPtGUhu_01DQ09y017wEexW8nIhiKOuiec-SQu2z2gHWAalc2VzTa6MLKpWJZcX-2S3ne7D_KAvkofNtdVWS47QEyz1ZxdpqG4cBEunFJ-zqRRGYaAsgEDwzYr6BrBNs_0k20X0QBAWg0BxSSYfa0bSoqkUdKgEkwHttngca_1h9Kl1dSIQdXwBiY4vLNGs6Lb-mk-b1HTpC4oHxCemIt-RQ"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="bg-coffee-dark text-white py-20 px-6 mt-12 reveal">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 border-b border-white/10 pb-12 mb-12">
+            <div>
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="material-icons text-primary text-3xl">nature_people</span>
+                    <span class="text-xl font-extrabold tracking-tight uppercase">Coorg Expedition</span>
+                </div>
+                <p class="text-white/60 leading-relaxed font-light">
+                    Crafting authentic agricultural experiences in the Scotland of India. Connecting people with the source of their daily cup.
+                </p>
+            </div>
+            <div class="md:col-span-2 grid grid-cols-2 md:grid-cols-3 gap-8">
+                <div>
+                    <h5 class="font-bold mb-6 uppercase tracking-widest text-sm text-primary">Location</h5>
+                    <p class="text-white/60 font-light">Madikeri Main Road,<br/>Kodagu, Karnataka 571201</p>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 uppercase tracking-widest text-sm text-primary">Connect</h5>
+                    <p class="text-white/60 font-light">explore@coorgexpedition.com<br/>+91 98765 43210</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-white/40 text-sm">© 2024 Coorg Coffee Expedition. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="../join.html" class="fixed bottom-10 right-10 bg-primary text-white py-4 px-8 rounded-full shadow-2xl shadow-primary/40 flex items-center gap-3 hover:scale-105 active:scale-95 transition-all z-[100] group">
+        <span class="material-icons group-hover:rotate-12 transition-transform">payments</span>
+        <span class="font-bold uppercase tracking-widest text-sm">Contact for Pricing</span>
+    </a>
+
+    <script>
+        // Initialize Lenis
+        const lenis = new Lenis()
+        function raf(time) {
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+        requestAnimationFrame(raf)
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax effect for hero image
+        gsap.to(".hero-img", {
+            yPercent: 30,
+            ease: "none",
+            scrollTrigger: {
+                trigger: "section",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        const reveals = document.querySelectorAll('.reveal');
+        reveals.forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 90%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+</html>
